@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot Sign In</title>
+  <link  href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" >
+  
+  <style>
+    body {
+      background-image: url(images.jpeg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: #333;
+    }
+    .image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 200px;
+      margin-top: 900px;
+    }
+    img {
+      width: 550px;
+      height: 900px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(236, 11, 11, 0.3);
+      transition: transform 0.3s;
+    }
+    img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-black/50">
+  <div class="bg-white/90 shadow-2xl rounded-2xl p-8 w-full max-w-md backdrop-blur-md" style="background-color:rgba(146, 212, 238, 0.658);">
+    <h1>Android and Windows Operating Systems</h1>
+      <div class="image-container">
+        <div>
+          <h2>Android</h2>
+          <img src="images.png" alt="Android Logo">
+        </div>
+        <div>
+          <h2>Windows</h2>
+          <img src="download.png" alt="Windows Logo">
+        </div>
+      </div>
+  </div>
+</body>
+</html>
